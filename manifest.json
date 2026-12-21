@@ -1,0 +1,22 @@
+{
+  "name": "Leave & Attendance Management System",
+  "short_name": "Leave & Attendance",
+  "description": "Leave and Attendance Management System for office staff",
+ "start_url": "https://script.google.com/macros/s/AKfycbwBU1IgEg4htrBB2sEFU1o3w-RstqMErhQRRl6WjmcSMtXqNgy4_FE4gUxA-iBhqWgO/exec",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1456b8",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://drive.google.com/thumbnail?id=1upYc6QL72gSiHNQWWC-DL33PFXxNm1pO&sz=w192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://drive.google.com/thumbnail?id=1upYc6QL72gSiHNQWWC-DL33PFXxNm1pO&sz=w512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
