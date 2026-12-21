@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Leave & Attendance Management System</title>
+
+  <meta name="theme-color" content="#1456b8">
+  <link rel="manifest" href="./manifest.json">
+
+  <link rel="icon" href="https://drive.google.com/thumbnail?id=1upYc6QL72gSiHNQWWC-DL33PFXxNm1pO&sz=w512">
+  <link rel="apple-touch-icon" href="https://drive.google.com/thumbnail?id=1upYc6QL72gSiHNQWWC-DL33PFXxNm1pO&sz=w512">
+</head>
+
+<body>
+  <h2>Leave & Attendance Management System</h2>
+  <p>Staff Leave and Attendance Portal</p>
+
+  <button onclick="openApp()">Open Application</button>
+
+  <script>
+    function openApp() {
+      window.location.href =
+      "https://script.google.com/macros/s/AKfycbwBU1IgEg4htrBB2sEFU1o3w-RstqMErhQRRl6WjmcSMtXqNgy4_FE4gUxA-iBhqWgO/exec";
+    }
+
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./sw.js");
+    }
+  </script>
+</body>
+</html>
