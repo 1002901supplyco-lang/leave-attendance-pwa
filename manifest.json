@@ -1,22 +1,25 @@
 {
+  "id": "./",
   "name": "Leave & Attendance Management System",
   "short_name": "Leave & Attendance",
   "description": "Leave and Attendance Management System for office staff",
- "start_url": "./",
-"scope": "./",
-"id": "./",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
+  "display_override": [
+    "standalone"
+  ],
   "background_color": "#ffffff",
   "theme_color": "#1456b8",
   "orientation": "portrait",
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/1002901supplyco-lang/leave-attendance-pwa/main/leave_attendance_icon_192.png",
+      "src": "./leave_attendance_icon_192.png?v=3",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "https://raw.githubusercontent.com/1002901supplyco-lang/leave-attendance-pwa/main/leave_attendance_icon_512.png",
+      "src": "./leave_attendance_icon_512.png?v=3",
       "sizes": "512x512",
       "type": "image/png"
     }
